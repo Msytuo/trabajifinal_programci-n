@@ -1,0 +1,24 @@
+{
+    "20261216_181237": {
+        "jugador": "Prueba 1",
+        "ocho_reyes": true,
+        "indice_mano": 0,
+        "marcador": {
+            "Tu Pareja": 11,
+            "Pareja Rival": 18
+        },
+        "id_partida": "20261216_181237",
+        "fecha_guardado": "16/12/2026 18:14"
+    },
+    "20261216_185246": {
+        "jugador": "Prueba7",
+        "ocho_reyes": true,
+        "indice_mano": 1,
+        "marcador": {
+            "Tu Pareja": 2,
+            "Pareja Rival": 8
+        },
+        "id_partida": "20261216_185246",
+        "fecha_guardado": "16/12/2026 18:52"
+    }
+}

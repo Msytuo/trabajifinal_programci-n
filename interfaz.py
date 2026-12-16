@@ -224,7 +224,7 @@ class AppMus:
         for jugador in orden:
             if jugador == "Tú":
                 break
-            if baraja.evaluar_pares(self.manos[jugador], ocho)[0] >= 2 or baraja.evaluar_juego(self.manos[jugador], ocho)[0]:
+            if baraja.evaluar_pares(self.manos[jugador], ocho)[0] >= 2 or baraja.evaluar_juego(self.manos[jugador], ocho)[2] in (31, 32, 40):
                 self.dibujar_cartas(seleccionables=False)
                 self.preparar_lances(f"¡{jugador} (antes de mano) dice: NO HAY MUS!")
                 return
@@ -252,7 +252,7 @@ class AppMus:
         idx_tu = orden.index("Tú")
 
         for jugador in orden[idx_tu + 1:]:
-            if baraja.evaluar_pares(self.manos[jugador], ocho)[0] >= 2 or baraja.evaluar_juego(self.manos[jugador], ocho)[0]:
+            if baraja.evaluar_pares(self.manos[jugador], ocho)[0] >= 2 or baraja.evaluar_juego(self.manos[jugador], ocho)[2] in (31, 32, 40):
                 self.cartas_seleccionadas.clear()
                 self.dibujar_cartas(seleccionables=False)
                 self.preparar_lances(f"¡{jugador} corta el Mus: NO HAY MUS!")

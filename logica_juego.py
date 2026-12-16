@@ -27,13 +27,13 @@ def jugador_puede_hablar(manos, jugador, lance, ocho_reyes):
 def evaluar_fuerza_bot(lance, mano, ocho_reyes):
     """Determina si un bot tiene cartas suficientes para envidar o aceptar."""
     if lance == "Grande":
-        return baraja.evaluar_grande(mano, ocho_reyes)[0] >= 11
+        return baraja.evaluar_grande(mano, ocho_reyes)[0] >= 12
     elif lance == "Chica":
         return baraja.evaluar_chica(mano, ocho_reyes)[0] == 1
     elif lance == "Pares":
-        return baraja.evaluar_pares(mano, ocho_reyes)[0] >= 2
+        return baraja.evaluar_pares(mano, ocho_reyes)[0] >= 1
     elif lance == "Juego":
-        return baraja.evaluar_juego(mano, ocho_reyes)[2] in (31, 32, 40)
+        return baraja.evaluar_juego(mano, ocho_reyes)[2] in (31, 32, 40, 39, 38)
     elif lance == "Punto":
         return baraja.evaluar_juego(mano, ocho_reyes)[2] >= 28
     return False
