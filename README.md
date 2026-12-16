@@ -1,25 +1,20 @@
 # Proyecto Mus
 
-Este es mi proyecto de python, es un simulador del mus (el juego de cartas). Juegas tu con un compañero contra 2 rivales, los 3 son bots. Gana la pareja que llegue antes a 40 piedras.
+Este es nuestro proyecto de python, es un simulador del "mus" (el juego de cartas). Juegas tu con un compañero contra 2 rivales, los 3 son bots. Gana la pareja que llegue antes a 40 piedras.
 
 ## Que hace falta
 
 - Python 3
-- Pillow (es para dibujar las cartas)
+- Pillow (es para dibujar las cartas: espadas, oros, copas y bastos)
 
 ```
-pip install pillow
+python -m pip install pillow
 ```
 
 ## Como se ejecuta
-
-Hay dos versiones. La de ventanas:
-
-```
-python interfaz.py
 ```
 
-y la de consola, que fue la que hice primero y luego ya hice la otra:
+ la de consola, que fue la que hice primero y luego ya hice la otra:
 
 ```
 python main.py
@@ -35,7 +30,7 @@ Primero va el mus. En la version de ventanas pinchas en las cartas que quieres t
 
 Despues van los lances: grande, chica, pares y juego (o punto si nadie tiene juego). Puedes pasar, envidar u órdago. Al final de la mano se cuentan las piedras.
 
-Si no sabes jugar al mus pues esto no te lo voy a explicar entero porque es muy largo.
+Si no sabes jugar al mus pregúntale como jugar a Marcos que te lo explica mejor.
 
 ## Archivos
 
@@ -50,5 +45,3 @@ Si no sabes jugar al mus pues esto no te lo voy a explicar entero porque es muy 
 
 - Los bots son bastante simples, no van de farol ni nada
 - Las dos versiones no funcionan exactamente igual (la de ventanas esta mas completa)
-- Hay codigo repetido entre main.py y interfaz.py
-- Las cartas se podrian ver mas bonitas
