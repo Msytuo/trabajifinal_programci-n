@@ -12,9 +12,6 @@ python -m pip install pillow
 ```
 
 ## Como se ejecuta
-```
-
- la de consola, que fue la que hice primero y luego ya hice la otra:
 
 ```
 python main.py
@@ -44,4 +41,6 @@ Si no sabes jugar al mus pregúntale como jugar a Marcos que te lo explica mejor
 ## Cosas que faltan o se podrian mejorar
 
 - Los bots son bastante simples, no van de farol ni nada
-- Las dos versiones no funcionan exactamente igual (la de ventanas esta mas completa)
+- No esta añadido el concepto de prioridad de victoria en caso de empates entre los jugadores 2 y 3
+- El sistema de apuestas es muy simple no hay forma de apostar 3 piedras son apuestas muy lineales
+- Se podría añadir un sistema de sellas, también faltan excepciones como las manos conocidas como "La Real" y "El Perete". 
