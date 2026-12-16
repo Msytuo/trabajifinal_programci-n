@@ -43,4 +43,4 @@ Si no sabes jugar al mus pregúntale como jugar a Marcos que te lo explica mejor
 - Los bots son bastante simples, no van de farol ni nada
 - No esta añadido el concepto de prioridad de victoria en caso de empates entre los jugadores 2 y 3
 - El sistema de apuestas es muy simple no hay forma de apostar 3 piedras son apuestas muy lineales
-- Se podría añadir un sistema de sellas, también faltan excepciones como las manos conocidas como "La Real" y "El Perete". 
+- Se podría añadir un sistema de señas con las señas prestablecidas en el mus, también faltan excepciones como las manos conocidas como "La Real" y "El Perete". 
